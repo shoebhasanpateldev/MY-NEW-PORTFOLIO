@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shoeb Hasan Patel | Aspiring Software Engineer Portfolio</title>
+<meta name="description" content="Portfolio of Shoeb Hasan Patel, FY B.Sc. IT student, aspiring software engineer, creative editor and technology enthusiast.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F0E8;--ink:#151515;--card:#ece5d8;--line:#d6ccba;--muted:#5a554c;--o:#F28C28;--cream:#F5F0E8;--black:#151515;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151515;--ink:#F5F0E8;--card:#202020;--line:#3a3a3a;--muted:#b5ada0}}
+:root[data-theme="dark"]{--bg:#151515;--ink:#F5F0E8;--card:#202020;--line:#3a3a3a;--muted:#b5ada0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.w{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}
+.star{width:22px;height:22px;fill:var(--o)}
+nav ul{display:flex;gap:30px;list-style:none;padding:0}
+nav a{text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--o);transition:width .25s}
+nav a:hover::after{width:100%}
+.burger{display:none;background:none;border:1.5px solid var(--ink);border-radius:10px;width:44px;height:44px;cursor:pointer;color:var(--ink)}
+.burger span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+section{padding:110px 0}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1}
+h2{font-size:clamp(38px,6vw,76px);margin-bottom:18px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;color:var(--muted);margin-bottom:16px}
+.tag::before{content:"";width:10px;height:10px;background:var(--o);border-radius:50%}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:48px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--black);color:var(--cream);text-decoration:none;font-weight:500;padding:6px 6px 6px 26px;border-radius:99px;border:0;font:500 16px 'Space Grotesk';cursor:pointer;transition:background .25s,color .25s}
+.btn i{width:44px;height:44px;border-radius:50%;background:var(--o);display:grid;place-items:center;font-style:normal;color:var(--black);transition:transform .25s}
+.btn:hover{background:var(--o);color:var(--black)}
+.btn:hover i{transform:rotate(45deg);background:var(--black);color:var(--o)}
+.btn.out{background:transparent;color:var(--ink);border:1.5px solid var(--ink);padding:6px 26px;height:56px}
+.btn.out:hover{background:var(--o);border-color:var(--o);color:var(--black)}
+/* hero */
+.hero{padding:70px 0 90px;position:relative}
+.hero h1{font-size:clamp(54px,12.5vw,168px);font-weight:400;line-height:.9;letter-spacing:-.045em;text-transform:uppercase}
+.hero h1 span{display:block}
+.hero h1 span+span{padding-left:clamp(20px,9vw,140px)}
+.hrow{display:grid;grid-template-columns:1fr 330px;gap:56px;margin-top:56px;align-items:end}
+.hi{font-size:clamp(20px,2.4vw,28px);letter-spacing:-.01em;line-height:1.35;margin-bottom:16px;max-width:30ch}
+.hi b{font-weight:500;color:var(--o)}
+.desc{color:var(--muted);max-width:52ch;margin-bottom:30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.photo{border:1.5px solid var(--ink);border-radius:6px;aspect-ratio:4/5;overflow:hidden;box-shadow:12px 12px 0 var(--o);background:var(--card)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.spin{position:absolute;right:420px;bottom:96px;width:120px;height:120px}.star.big{width:64px;height:64px;fill:var(--ink);margin-bottom:22px;display:block}.side{position:absolute;right:24px;top:150px;max-width:210px;font-size:14px;line-height:1.45}
+.spin text{font:500 12.5px 'Space Grotesk';letter-spacing:.14em;fill:var(--ink);text-transform:uppercase}
+.spin svg{animation:rot 16s linear infinite;width:100%;height:100%}
+@keyframes rot{to{transform:rotate(360deg)}}
+/* marquee */
+.band{background:var(--black);color:var(--cream);overflow:hidden;padding:22px 0;white-space:nowrap}
+.band div{display:inline-flex;gap:34px;animation:mq 28s linear infinite;font-weight:500;font-size:20px;text-transform:uppercase;align-items:center;padding-right:34px}
+.band svg{width:20px;height:20px;fill:var(--o)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:60px}
+.about p{margin-bottom:18px;font-size:19px;line-height:1.6}
+.about p.m{color:var(--muted);font-size:17px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid var(--ink)}
+.facts div{padding:18px 18px 0 0}
+.facts b{display:block;font-size:22px;font-weight:500}
+.facts span{font-size:14px;color:var(--muted)}
+/* education */
+.edu{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:200px 1fr auto;gap:28px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start;transition:padding .3s,background .3s}
+.row:hover{padding-left:14px}
+.row .yr{font-weight:500;color:var(--o)}
+.row h3{font-size:clamp(24px,3.4vw,38px);margin-bottom:8px}
+.row p{color:var(--muted)}
+.pill{border:1.5px solid var(--ink);border-radius:99px;padding:4px 16px;font-size:14px;white-space:nowrap}
+.pill.on{background:var(--o);border-color:var(--o);color:var(--black)}
+/* skills */
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px}
+.sk header{position:static;border:0;background:none;display:flex;justify-content:space-between;font-weight:500;margin-bottom:10px;font-size:18px}
+.sk small{color:var(--muted);font-size:14px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--o);border-radius:9px;transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.sk{padding:18px 0;border-bottom:1px solid var(--line)}
+/* interests */
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.ic{background:var(--card);border:1.5px solid var(--line);border-radius:6px;padding:26px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s,background .3s,color .3s,border-color .3s}
+.ic:hover{transform:translateY(-6px);background:var(--black);color:var(--cream);border-color:var(--black)}
+.ic .n{width:46px;height:46px;border-radius:50%;background:var(--o);display:grid;place-items:center;color:var(--black);font-weight:700}
+.ic h3{font-size:23px;line-height:1.15}
+/* contact */
+#contact{background:var(--black);color:var(--cream);border-top:1px solid var(--line)}
+#contact .tag{color:#b5ada0}
+#contact .lead{color:#b5ada0}
+.cg{display:grid;grid-template-columns:1fr 1.1fr;gap:64px}
+.links a{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid #3a3a3a;text-decoration:none;font-size:19px;transition:color .2s,padding .3s}
+.links a:hover{color:var(--o);padding-left:10px}
+.links small{display:block;color:#b5ada0;font-size:13px}
+form{display:grid;gap:18px}
+label{font-size:14px;color:#b5ada0;display:block;margin-bottom:6px}
+input,textarea{width:100%;background:transparent;border:0;border-bottom:1.5px solid #5a5a5a;color:var(--cream);font:400 18px 'Space Grotesk';padding:10px 0;border-radius:0}
+input:focus,textarea:focus{outline:0;border-color:var(--o)}
+textarea{min-height:120px;resize:vertical}
+.err{color:#ff9a8a;font-size:13px;min-height:18px;display:block;margin-top:4px}
+#contact .btn{background:var(--o);color:var(--black)}
+#contact .btn i{background:var(--cream)}
+#contact .btn:hover{background:var(--cream)}
+#ok{color:#9be29b;min-height:24px}
+footer{background:var(--black);color:#b5ada0;font-size:14px;padding:22px 0;border-top:1px solid #3a3a3a}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:1100px){.spin,.side{display:none}}
+@media (max-width:860px){
+section{padding:76px 0}
+.burger{display:block}
+nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .35s}
+nav.open{max-height:360px}
+nav ul{flex-direction:column;gap:0;padding:8px 24px 18px}
+nav a{display:block;padding:12px 0;font-size:20px}
+.hrow,.about,.cg,.sgrid{grid-template-columns:1fr}
+.hrow .photo{max-width:340px;order:-1}
+.row{grid-template-columns:1fr;gap:8px}
+.spin{display:none}
+.facts{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="st" viewBox="0 0 24 24"><path d="M12 0c.8 6.2 5.8 11.2 12 12-6.2.8-11.2 5.8-12 12-.8-6.2-5.8-11.2-12-12C6.200 11.200 11.200 6.200 12 0z"/></symbol></svg>
+<header><div class="w">
+<a class="logo" href="#home" aria-label="Shoeb Hasan Patel, home"><svg class="star"><use href="#st"/></svg>Shoeb Hasan Patel</a>
+<button class="burger" id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="nv"><span></span><span></span><span></span></button>
+<nav id="nv" aria-label="Main"><ul>
+<li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#interests">Interests</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="w">
+<div class="spin" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#cp">Scroll down - Scroll down - Scroll down -</textPath></text></svg></div>
+<svg class="star big" aria-hidden="true"><use href="#st"/></svg><p class="side">Aspiring Software Engineer. FY B.Sc. IT student, creative editor and technology enthusiast.</p><h1><span>Shoeb</span><span>Hasan Patel</span></h1>
+<div class="hrow">
+<div>
+<p class="hi">Hi, I'm Shoeb Hasan Patel. An aspiring <b>Software Engineer</b>, creative editor and technology enthusiast.</p>
+<p class="desc">I'm a first-year B.Sc. IT student who enjoys editing videos and photos, studying the financial markets, and learning how software is built. I am growing my skills one step at a time.</p>
+<div class="btns"><a class="btn" href="#about">Explore My Work <i>&#8599;</i></a><a class="btn out" href="#contact">Contact Me</a></div>
+</div>
+<div class="photo"><img src="me.jpg" alt="Portrait of Shoeb Hasan Patel" width="520" height="520"></div>
+</div>
+</div></section>
+
+<div class="band" aria-hidden="true"><div>
+<span>Aspiring Software Engineer</span><svg><use href="#st"/></svg><span>Creative Editor</span><svg><use href="#st"/></svg><span>Technology Enthusiast</span><svg><use href="#st"/></svg><span>Lifelong Learner</span><svg><use href="#st"/></svg>
+<span>Aspiring Software Engineer</span><svg><use href="#st"/></svg><span>Creative Editor</span><svg><use href="#st"/></svg><span>Technology Enthusiast</span><svg><use href="#st"/></svg><span>Lifelong Learner</span><svg><use href="#st"/></svg>
+</div></div>
+
+<section id="about"><div class="w about">
+<div class="rv"><span class="tag">About me</span><h2>Curious by nature.</h2></div>
+<div class="rv">
+<p>I am currently pursuing FY B.Sc. Information Technology, after completing my HSC in the Commerce stream with Information Technology and Mathematics.</p>
+<p class="m">That mix gave me logical thinking from Maths and a practical view of how business and markets work. I am interested in technology, software development, creativity and continuous learning, and my goal is to become a software engineer.</p>
+<div class="facts"><div><b>FY B.Sc. IT</b><span>Currently pursuing</span></div><div><b>HSC Commerce</b><span>IT and Maths</span></div><div><b>Software Engineer</b><span>Career goal</span></div></div>
+</div></div></section>
+
+<section id="education" style="padding-top:0"><div class="w">
+<div class="rv"><span class="tag">Education</span><h2>My journey so far.</h2></div>
+<div class="edu rv">
+<div class="row"><span class="yr">Present</span><div><h3>FY B.Sc. Information Technology</h3><p>First-year college student building a base in IT and programming.</p></div><span class="pill on">Currently pursuing</span></div>
+<div class="row"><span class="yr">Completed</span><div><h3>HSC, Commerce Stream</h3><p>Higher Secondary Certificate, completed after Class 12.</p></div><span class="pill">Completed</span></div>
+<div class="row"><span class="yr">Subjects</span><div><h3>Information Technology and Mathematics</h3><p>Core subjects that led me towards a career in software.</p></div><span class="pill">HSC</span></div>
+</div></div></section>
+
+<section id="skills" style="padding-top:0"><div class="w">
+<div class="rv"><span class="tag">Skills</span><h2>Honest about my level.</h2><p class="lead">These bars show where I am today, not where I want to be.</p></div>
+<div class="sgrid rv">
+<div class="sk"><header><span>Video Editing</span><small>Basic</small></header><div class="bar"><i data-w="40"></i></div></div>
+<div class="sk"><header><span>Photo Editing</span><small>Basic</small></header><div class="bar"><i data-w="40"></i></div></div>
+<div class="sk"><header><span>Trading Knowledge</span><small>70% learning progress</small></header><div class="bar"><i data-w="70"></i></div></div>
+<div class="sk"><header><span>Information Technology</span><small>Academic knowledge</small></header><div class="bar"><i data-w="55"></i></div></div>
+<div class="sk"><header><span>Creative Thinking</span><small>Strong interest</small></header><div class="bar"><i data-w="65"></i></div></div>
+<div class="sk"><header><span>Problem Solving</span><small>Improving</small></header><div class="bar"><i data-w="60"></i></div></div>
+</div></div></section>
+
+<section id="interests" style="padding-top:0"><div class="w">
+<div class="rv"><span class="tag">Interests</span><h2>What keeps me busy.</h2></div>
+<div class="igrid rv">
+<div class="ic"><span class="n">1</span><h3>Video Editing</h3></div>
+<div class="ic"><span class="n">2</span><h3>Photo Editing</h3></div>
+<div class="ic"><span class="n">3</span><h3>Trading and Financial Markets</h3></div>
+<div class="ic"><span class="n">4</span><h3>Technology and Software Development</h3></div>
+<div class="ic"><span class="n">5</span><h3>Learning New Skills</h3></div>
+</div></div></section>
+
+<section id="contact"><div class="w cg">
+<div class="rv"><span class="tag">Contact</span><h2>Let's Work Together</h2><p class="lead">Have an opportunity, a project idea, or just want to say hello? Send me a message.</p>
+<div class="links">
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shoebthealpha7002@gmail.com" target="_blank" rel="noopener"><span><small>Email</small>shoebthealpha7002@gmail.com</span><span>&#8599;</span></a>
+<a href="https://www.linkedin.com/in/shoeb-patel-218683429" target="_blank" rel="noopener"><span><small>LinkedIn</small>linkedin.com/in/shoeb-patel-218683429</span><span>&#8599;</span></a>
+<a href="https://github.com/shoebhasanpateldev" target="_blank" rel="noopener"><span><small>GitHub</small>github.com/shoebhasanpateldev</span><span>&#8599;</span></a>
+</div><button type="button" id="cp" class="btn p" style="margin-top:24px">Copy email address</button><p id="cpok" role="status" style="margin-top:10px;font-size:14px;color:#9be29b;min-height:20px"></p></div>
+<form id="f" class="rv" novalidate>
+<div><label for="n">Name</label><input id="n" autocomplete="name"><span class="err" id="en"></span></div>
+<div><label for="e">Email</label><input id="e" type="email" autocomplete="email"><span class="err" id="ee"></span></div>
+<div><label for="m">Message</label><textarea id="m"></textarea><span class="err" id="em"></span></div>
+<div><button class="btn" type="submit">Send message <i>&#8599;</i></button></div>
+<p id="ok" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="w"><span>&copy; 2026 Shoeb Hasan Patel</span><a href="#home">Back to top</a></div></footer>
+
+<script>
+document.documentElement.classList.add("js");
+var EMAIL="shoebthealpha7002@gmail.com";
+// menu
+var bg=document.getElementById("bg"),nv=document.getElementById("nv");
+function tg(o){nv.classList.toggle("open",o);bg.classList.toggle("open",o);bg.setAttribute("aria-expanded",o)}
+bg.onclick=function(){tg(!nv.classList.contains("open"))};
+nv.querySelectorAll("a").forEach(function(a){a.onclick=function(){tg(false)}});
+// reveal + bars
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");x.target.querySelectorAll(".bar i").forEach(function(b){b.style.width=b.dataset.w+"%"});io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+// copy email
+document.getElementById("cp").onclick=function(){var ok=document.getElementById("cpok");function done(){ok.textContent="Email address copied: "+EMAIL}
+function fb(){var t=document.createElement("textarea");t.value=EMAIL;document.body.appendChild(t);t.select();try{document.execCommand("copy");done()}catch(x){ok.textContent="Please copy: "+EMAIL}document.body.removeChild(t)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(EMAIL).then(done,fb)}else{fb()}};
+// form
+var f=document.getElementById("f");
+function er(id,m){document.getElementById(id).textContent=m;return !m}
+f.onsubmit=function(ev){ev.preventDefault();
+var n=f.n.value.trim(),e=f.e.value.trim(),m=f.m.value.trim();
+var a=er("en",n.length<2?"Please enter your name.":""),
+b=er("ee",/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)?"":"Please enter a valid email address."),
+c=er("em",m.length<10?"Message must be at least 10 characters.":"");
+if(a&&b&&c){window.open("https://mail.google.com/mail/?view=cm&fs=1&to="+EMAIL+"&su="+encodeURIComponent("Portfolio message from "+n)+"&body="+encodeURIComponent(m+"\n\n"+n+" ("+e+")"),"_blank","noopener");
+document.getElementById("ok").textContent="Thank you, "+n+". Gmail should open in a new tab with your message.";f.reset()}};
+</script>
+</body>
+</html>
